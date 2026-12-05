@@ -6,6 +6,7 @@
 **Author:** Karam El labadie, BSc in Computer Science (*Informatica*), Università Ca' Foscari Venezia (A.Y. 2025/2026)
 **Supervisor:** Prof. Filippo Bergamasco
 **Full document:** [tesi.pdf](./tesi.pdf) *(in Italian, 60 pages)*
+**Cloud tradeoffs writeup:** [From Postgres + pgvector to Firestore + browser WASM](https://karamellabadie.hashnode.dev/from-postgres-pgvector-to-firestore-browser-wasm-cloud-tradeoffs-on-a-student-budget)
 
 ---
 
